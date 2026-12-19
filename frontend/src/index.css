@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { margin: 0; font-family: Inter, system-ui, sans-serif; }
+.card { @apply bg-panel border border-line rounded-lg p-4; }
+.btn { @apply px-3 py-1.5 rounded border border-line bg-panel hover:bg-line text-sm; }
+.btn-on { @apply bg-accent border-accent text-white; }
+.inp { @apply bg-bg border border-line rounded px-2 py-1 text-sm; }
+th { @apply text-left text-slate-400 font-normal px-2 py-1; } td { @apply px-2 py-1 border-t border-line; }
