@@ -1,3 +1,4 @@
+<p align="center"><img src="logo/logo-horizontal.png" width="520" alt="MarketFrame"></p>
 # MarketFrame
 
 **Real-time forex and crypto market recorder with frame-by-frame replay and a TradingView-style chart.**
